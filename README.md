@@ -11,7 +11,6 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 - **Component-level permissions** — grant `read`, `write`, or `admin` access scoped to specific tree paths
 - **Delta versioning** — incremental version records with add/modify/remove snapshots and replay support
 - **REST API** — endpoints for containers, tree traversal, search, permissions, and version history
-- **Benchmark tooling** — seed 10,000 directories and measure sub-50ms retrieval targets
 
 ## Quick Start
 
