@@ -1,4 +1,4 @@
-# Singularity
+
 
 **Selective Access File Container** — a secure file bundling layer with component-level permissions, hierarchical metadata organization, and incremental delta-based version control.
 
@@ -147,4 +147,4 @@ tests/            # Unit tests
 
 ## License
 
-MIT
+
