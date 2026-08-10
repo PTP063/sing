@@ -1,8 +1,43 @@
+# 🌌 Singularity
 
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 **Selective Access File Container** — a secure file bundling layer with component-level permissions, hierarchical metadata organization, and incremental delta-based version control.
 
-Built with **Node.js**, **Express**, and **MongoDB**.
+## Architecture
+
+```mermaid
+graph TD
+    subgraph Clients
+        A[Client Application]
+    end
+
+    subgraph "API Layer (Express)"
+        B[Authentication Middleware]
+        C[Permissions Middleware]
+        D[Tree Traversal Engine]
+        E[Delta Versioning System]
+    end
+
+    subgraph "Database (MongoDB)"
+        F[(Containers)]
+        G[(Tree Nodes)]
+        H[(Permissions)]
+        I[(Version Deltas)]
+    end
+
+    A -->|x-principal-id| B
+    B --> C
+    C --> D
+    C --> E
+    D -->|Compound Index Scans| G
+    E -->|Snapshot Replay| I
+    C -.-> H
+    D -.-> F
+```
 
 ## Features
 
